@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MCP Server GUI</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>MCP Server GUI</h1>
+    
+    <div class="panel">
+      <h2>Search (Tavily)</h2>
+      <input type="text" id="searchInput" placeholder="Enter search query">
+      <button onclick="performSearch()">Search</button>
+      <div id="searchResults" class="results"></div>
+    </div>
+
+    <div class="panel">
+      <h2>List of Files and Folders</h2>
+      <button onclick="listFiles('/')">Browse Files</button>
+      <div id="fileResults" class="results"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
